@@ -1,0 +1,23 @@
+# Substack paste drafts stay private — never push these
+PUBLISH*.md
+**/PUBLISH*.md
+
+# Local / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Part 2 metrics stack (not in Part 1 publish path)
+sandbox/backpressure/grafana/
+sandbox/backpressure/prometheus/
+sandbox/backpressure/python/metrics_server.py
+sandbox/backpressure/figures/
+
+# Article markdown stays private (Substack + private notes repo)
+01-backpressure.md
+02-metrics-on-streaming.md
+*.md
+!README.md
+!sandbox/**/README.md

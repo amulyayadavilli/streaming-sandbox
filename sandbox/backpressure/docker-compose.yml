@@ -1,0 +1,8 @@
+services:
+  python:
+    build: ./python
+    image: streaming-sandbox-backpressure-python
+
+  java:
+    build: ./java
+    image: streaming-sandbox-backpressure-java
